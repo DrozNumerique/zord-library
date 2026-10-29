@@ -260,6 +260,12 @@ div.floatingText {
 	display:block ! important;
 	outline:1px solid orange;
 }
+
+div.floatingText[data-rend="quote"] {
+	outline-color: blue;
+	padding: 1em;
+}
+
 /*
 [data-rend]
 	[data-0] => div
