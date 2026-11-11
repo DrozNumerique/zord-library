@@ -610,6 +610,7 @@ div.list {
 	list-style-position: inside;
 	display:block ! important;
 	list-style: square inside url('data:image/gif;base64,R0lGODlhBQAKAIABAAAAAP///yH5BAEAAAEALAAAAAAFAAoAAAIIjI+ZwKwPUQEAOw==');
+	padding: 0.5em 0;
 }
 
 div.list[data-rend="none"] {
