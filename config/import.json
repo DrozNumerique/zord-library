@@ -23,6 +23,7 @@
 		"fragment": [
 	        "title",
 	        "act",
+	        "ack",
 	        "appendix",
 	        "article",
 	        "bibliography",
