@@ -1334,7 +1334,7 @@ class LibraryImport extends Import {
     }
     
     private function getRefName($part) {
-        if ($this->is_fragment($part, false)) {
+        if ($this->is_fragment($part)) {
             return $part['name'];
         } else {
             if (isset($this->parts)) {
