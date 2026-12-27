@@ -660,7 +660,9 @@ class LibraryImport extends Import {
                 if (!file_exists($ref) || strpos(file_get_contents($ref), 'id="'.$part['id'].'"') === false) {
                     $this->xmlError('slice', $part['line'], $this->locale->messages->slice->error->embed, [
                         'type'  => $part['type'],
-                        'title' => $part['title']
+                        'title' => $part['title'],
+                        'id'    => $part['id'],
+                        'ref'   => $part['ref']
                     ]);
                     $result = false;
                 }

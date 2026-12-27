@@ -66,7 +66,7 @@
 			"error": {
 				"nodata": "Données incomplètes",
 				"notitle": "Il manque un titre",
-				"embed": "Problème d'imbrication avec l'élément [${type}] : ${title}"
+				"embed": "Problème d'imbrication avec l'élément [${type}] : ${title} => id ${id} manquant dans ${ref}"
 			}
 		},
 		"zoom": {
