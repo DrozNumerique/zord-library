@@ -1121,7 +1121,7 @@ class LibraryImport extends Import {
                 foreach ($subs as $sub) {
                     foreach ($this->parts as $entry) {
                         if ($entry['id'] == $sub->getAttribute('id')) {
-                            if ($this->is_fragment($entry)) {
+                            if ($this->is_fragment($entry, false)) {
                                 $sub->parentNode->removeChild($sub);
                             }
                             break;
