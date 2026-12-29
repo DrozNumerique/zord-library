@@ -65,7 +65,7 @@
 		"slice": {
 			"error": {
 				"nodata": "Missing data",
-				"notitle": "Title is missing for fragment ${id}",
+				"notitle": "Title is missing for node ${id} in fragment ${name}",
 				"embed": "Embbeding problem with element [${type}] : ${title} => id ${id} missing in ${ref}"
 			}
 		},

@@ -65,7 +65,7 @@
 		"slice": {
 			"error": {
 				"nodata": "Données incomplètes",
-				"notitle": "Il manque un titre pour le fragment ${id}",
+				"notitle": "Il manque un titre pour le noeud ${id} dans le fragment ${name}",
 				"embed": "Problème d'imbrication avec l'élément [${type}] : ${title} => id ${id} manquant dans ${ref}"
 			}
 		},

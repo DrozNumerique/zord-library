@@ -1022,7 +1022,7 @@ class LibraryImport extends Import {
     protected function handlePart(&$part, $ean, $folder) {
         $result = true;
         if (empty($part['title'])) {
-            $this->xmlError('slice', $part['line'], Zord::substitute($this->locale->messages->slice->error->notitle, ['id' => $part['id']]));
+            $this->xmlError('slice', $part['line'], Zord::substitute($this->locale->messages->slice->error->notitle, ['id' => $part['id'], 'name' => $part['name']]));
             $result = false;
         } else {
             if ($part['name'] == 'home') {
