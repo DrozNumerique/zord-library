@@ -875,7 +875,7 @@ class LibraryImport extends Import {
                             if (isset($caption)) {
                                 $img->setAttribute('alt', $caption);
                             } else {
-                                $img->setAttribute('alt', '');
+                                $img->setAttribute('alt', 'nocaption');
                                 $img->setAttribute('role', 'presentation');
                             }
                         }
