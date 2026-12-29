@@ -873,8 +873,9 @@ class LibraryImport extends Import {
                             $img->setAttribute('src', $this->url($ean, $graphic, 'data-url'));
                             $caption = $this->caption($graphic);
                             if (isset($caption)) {
-                                $img->setAttribute('alt', $this->caption($graphic));
+                                $img->setAttribute('alt', $caption);
                             } else {
+                                $img->setAttribute('alt', '');
                                 $img->setAttribute('role', 'presentation');
                             }
                         }
